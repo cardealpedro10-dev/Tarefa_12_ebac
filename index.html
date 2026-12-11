@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agência Criativa Web — Design responsivo, identidade digital, UX/UI e soluções web modernas." />
+  <title>Agência Criativa Web | Design Digital e Experiência Responsiva</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body class="page">
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a class="header__brand" href="#home" aria-label="Agência Criativa Web - Página inicial">
+        <span class="header__brand-mark" aria-hidden="true">ACW</span>
+        <span class="header__brand-name">Agência Criativa Web</span>
+      </a>
+
+      <button
+        type="button"
+        class="header__toggle"
+        aria-expanded="false"
+        aria-controls="menu-navegacao"
+        aria-label="Abrir ou fechar menu de navegação"
+      >
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="header__nav" id="menu-navegacao" aria-label="Navegação principal">
+        <ul class="header__nav-list">
+          <li class="header__nav-item"><a class="header__nav-link" href="#home">Home</a></li>
+          <li class="header__nav-item"><a class="header__nav-link" href="#sobre-nos">Sobre Nós</a></li>
+          <li class="header__nav-item"><a class="header__nav-link" href="#servicos">Serviços</a></li>
+          <li class="header__nav-item"><a class="header__nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="header__nav-item">
+            <a class="header__nav-link header__nav-link--cta" href="#contato">Contato</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page__main" id="conteudo-principal">
+    <!-- Seção Home (Banner de boas-vindas) -->
+    <section class="hero" id="home" aria-labelledby="titulo-hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__tag">Estúdio de Design Digital &amp; Interfaces Responsivas</p>
+          <h1 class="hero__title" id="titulo-hero">
+            Transformamos ideias em experiências digitais fluidas e de alto impacto.
+          </h1>
+          <p class="hero__lead">
+            Na <strong>Agência Criativa Web</strong>, unimos arquitetura semântica, estética contemporânea
+            e performance adaptativa para que sua marca funcione com precisão em smartphones, tablets e desktops.
+          </p>
+          <div class="hero__actions">
+            <a href="#servicos" class="btn btn--primary">Conhecer serviços</a>
+            <a href="#contato" class="btn btn--secondary">Solicitar proposta</a>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <img
+            class="hero__image"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 760'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231d4ed8'/%3E%3Cstop offset='100%25' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='760' rx='28' fill='url(%23g)'/%3E%3Crect x='90' y='95' width='1020' height='570' rx='18' fill='%23ffffff' fill-opacity='0.08' stroke='%23ffffff' stroke-opacity='0.2'/%3E%3Crect x='145' y='155' width='420' height='28' rx='8' fill='%2338bdf8'/%3E%3Crect x='145' y='210' width='620' height='18' rx='6' fill='%23e2e8f0' fill-opacity='0.75'/%3E%3Crect x='145' y='245' width='510' height='18' rx='6' fill='%23e2e8f0' fill-opacity='0.55'/%3E%3Crect x='145' y='325' width='280' height='240' rx='14' fill='%232563eb' fill-opacity='0.45'/%3E%3Crect x='455' y='325' width='280' height='240' rx='14' fill='%230ea5e9' fill-opacity='0.35'/%3E%3Crect x='765' y='325' width='290' height='240' rx='14' fill='%236366f1' fill-opacity='0.35'/%3E%3C/svg%3E"
+            srcset="
+              data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Crect width='480' height='360' rx='16' fill='%231d4ed8'/%3E%3Crect x='32' y='36' width='416' height='288' rx='12' fill='%230f172a'/%3E%3Crect x='56' y='68' width='220' height='20' rx='6' fill='%2338bdf8'/%3E%3Crect x='56' y='106' width='350' height='14' rx='5' fill='%23e2e8f0'/%3E%3Crect x='56' y='150' width='368' height='145' rx='10' fill='%232563eb' fill-opacity='0.5'/%3E%3C/svg%3E 480w,
+              data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600'%3E%3Crect width='900' height='600' rx='22' fill='%231e3a8a'/%3E%3Crect x='64' y='64' width='772' height='472' rx='16' fill='%230f172a'/%3E%3Crect x='104' y='112' width='340' height='24' rx='7' fill='%2338bdf8'/%3E%3Crect x='104' y='156' width='540' height='16' rx='6' fill='%23e2e8f0' fill-opacity='0.8'/%3E%3Crect x='104' y='220' width='320' height='260' rx='12' fill='%232563eb' fill-opacity='0.45'/%3E%3Crect x='456' y='220' width='320' height='260' rx='12' fill='%230ea5e9' fill-opacity='0.45'/%3E%3C/svg%3E 900w,
+              data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 760'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231d4ed8'/%3E%3Cstop offset='100%25' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='760' rx='28' fill='url(%23g)'/%3E%3Crect x='90' y='95' width='1020' height='570' rx='18' fill='%23ffffff' fill-opacity='0.08' stroke='%23ffffff' stroke-opacity='0.2'/%3E%3Crect x='145' y='155' width='420' height='28' rx='8' fill='%2338bdf8'/%3E%3Crect x='145' y='210' width='620' height='18' rx='6' fill='%23e2e8f0' fill-opacity='0.75'/%3E%3Crect x='145' y='245' width='510' height='18' rx='6' fill='%23e2e8f0' fill-opacity='0.55'/%3E%3Crect x='145' y='325' width='280' height='240' rx='14' fill='%232563eb' fill-opacity='0.45'/%3E%3Crect x='455' y='325' width='280' height='240' rx='14' fill='%230ea5e9' fill-opacity='0.35'/%3E%3Crect x='765' y='325' width='290' height='240' rx='14' fill='%236366f1' fill-opacity='0.35'/%3E%3C/svg%3E 1200w
+            "
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 90vw, 48vw"
+            alt="Representação visual de layout responsivo da Agência Criativa Web em diferentes resoluções"
+            width="1200"
+            height="760"
+          />
+          <figcaption class="hero__caption">
+            Arquitetura visual adaptativa para telas móveis, tablets e monitores widescreen.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section class="section about" id="sobre-nos" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Sobre Nós</p>
+          <h2 class="section__title" id="titulo-sobre">
+            Propósito, clareza visual e engenharia front-end centrada nas pessoas
+          </h2>
+          <p class="section__subtitle">
+            Somos uma equipe multidisciplinar dedicada a criar produtos digitais consistentes, acessíveis
+            e escaláveis para marcas que valorizam precisão técnica e identidade autoral.
+          </p>
+        </header>
+
+        <div class="about__list">
+          <article class="about__card">
+            <h3 class="about__card-title">Clareza Estrutural</h3>
+            <p class="about__card-description">
+              Cada página é construída com hierarquia semântica limpa, tipografia legível e navegação intuitiva.
+            </p>
+          </article>
+          <article class="about__card">
+            <h3 class="about__card-title">Responsividade Real</h3>
+            <p class="about__card-description">
+              Projetamos do mobile ao desktop utilizando unidades relativas, Flexbox, CSS Grid e media queries.
+            </p>
+          </article>
+          <article class="about__card">
+            <h3 class="about__card-title">Compromisso com Resultados</h3>
+            <p class="about__card-description">
+              Alinhamos estética, velocidade de carregamento e usabilidade para fortalecer a presença digital do cliente.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Serviços (Layout em Grid) -->
+    <section class="section section--alt services" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Serviços</p>
+          <h2 class="section__title" id="titulo-servicos">Soluções completas para o ecossistema digital</h2>
+          <p class="section__subtitle">
+            Conheça os principais serviços oferecidos pela Agência Criativa Web, organizados em grade adaptativa.
+          </p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23eff6ff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23dbeafe'/%3E%3Ccircle cx='140' cy='170' r='56' fill='%232563eb'/%3E%3Crect x='228' y='130' width='260' height='22' rx='6' fill='%231e3a8a'/%3E%3Crect x='228' y='168' width='200' height='16' rx='5' fill='%233b82f6'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23eff6ff'/%3E%3Ccircle cx='90' cy='110' r='38' fill='%232563eb'/%3E%3Crect x='148' y='88' width='170' height='16' rx='4' fill='%231e3a8a'/%3E%3Crect x='148' y='116' width='130' height='12' rx='4' fill='%233b82f6'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23eff6ff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23dbeafe'/%3E%3Ccircle cx='140' cy='170' r='56' fill='%232563eb'/%3E%3Crect x='228' y='130' width='260' height='22' rx='6' fill='%231e3a8a'/%3E%3Crect x='228' y='168' width='200' height='16' rx='5' fill='%233b82f6'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Design de Interfaces e UX"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Design de Interfaces &amp; UX</h3>
+            <p class="service-card__description">
+              Prototipação, fluxos de navegação e sistemas visuais focados em legibilidade e conversão.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23f0fdf4'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23dcfce7'/%3E%3Crect x='96' y='96' width='180' height='148' rx='10' fill='%2316a34a'/%3E%3Crect x='304' y='96' width='200' height='64' rx='10' fill='%2322c55e'/%3E%3Crect x='304' y='180' width='200' height='64' rx='10' fill='%234ade80'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23f0fdf4'/%3E%3Crect x='36' y='36' width='120' height='148' rx='8' fill='%2316a34a'/%3E%3Crect x='176' y='36' width='148' height='66' rx='8' fill='%2322c55e'/%3E%3Crect x='176' y='118' width='148' height='66' rx='8' fill='%234ade80'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23f0fdf4'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23dcfce7'/%3E%3Crect x='96' y='96' width='180' height='148' rx='10' fill='%2316a34a'/%3E%3Crect x='304' y='96' width='200' height='64' rx='10' fill='%2322c55e'/%3E%3Crect x='304' y='180' width='200' height='64' rx='10' fill='%234ade80'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Desenvolvimento Web Responsivo"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Desenvolvimento Web Responsivo</h3>
+            <p class="service-card__description">
+              Sites institucionais e landing pages com marcação semântica e adaptação fluida a qualquer tela.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23fefce8'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23fef08a'/%3E%3Ccircle cx='300' cy='170' r='74' fill='%23ca8a04'/%3E%3Ccircle cx='300' cy='170' r='36' fill='%23fefce8'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23fefce8'/%3E%3Ccircle cx='180' cy='110' r='54' fill='%23ca8a04'/%3E%3Ccircle cx='180' cy='110' r='26' fill='%23fefce8'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23fefce8'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23fef08a'/%3E%3Ccircle cx='300' cy='170' r='74' fill='%23ca8a04'/%3E%3Ccircle cx='300' cy='170' r='36' fill='%23fefce8'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Identidade Visual e Branding Digital"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Identidade Visual Digital</h3>
+            <p class="service-card__description">
+              Paletas cromáticas, diretrizes tipográficas e componentes reutilizáveis para marcas em crescimento.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23fdf2f8'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23fbcfe8'/%3E%3Crect x='110' y='115' width='110' height='110' rx='12' fill='%23db2777'/%3E%3Crect x='245' y='115' width='110' height='110' rx='12' fill='%23ec4899'/%3E%3Crect x='380' y='115' width='110' height='110' rx='12' fill='%23f472b6'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23fdf2f8'/%3E%3Crect x='42' y='65' width='76' height='90' rx='8' fill='%23db2777'/%3E%3Crect x='142' y='65' width='76' height='90' rx='8' fill='%23ec4899'/%3E%3Crect x='242' y='65' width='76' height='90' rx='8' fill='%23f472b6'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23fdf2f8'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23fbcfe8'/%3E%3Crect x='110' y='115' width='110' height='110' rx='12' fill='%23db2777'/%3E%3Crect x='245' y='115' width='110' height='110' rx='12' fill='%23ec4899'/%3E%3Crect x='380' y='115' width='110' height='110' rx='12' fill='%23f472b6'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Design System e Componentes"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Design Systems &amp; UI Kits</h3>
+            <p class="service-card__description">
+              Bibliotecas de componentes padronizados para acelerar entregas e manter coerência entre páginas.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23eef2ff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23e0e7ff'/%3E%3Crect x='110' y='190' width='70' height='60' rx='8' fill='%23818cf8'/%3E%3Crect x='215' y='150' width='70' height='100' rx='8' fill='%236366f1'/%3E%3Crect x='320' y='110' width='70' height='140' rx='8' fill='%234f46e5'/%3E%3Crect x='425' y='85' width='70' height='165' rx='8' fill='%233730a3'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23eef2ff'/%3E%3Crect x='54' y='124' width='46' height='56' rx='6' fill='%23818cf8'/%3E%3Crect x='124' y='96' width='46' height='84' rx='6' fill='%236366f1'/%3E%3Crect x='194' y='68' width='46' height='112' rx='6' fill='%234f46e5'/%3E%3Crect x='264' y='46' width='46' height='134' rx='6' fill='%233730a3'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23eef2ff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23e0e7ff'/%3E%3Crect x='110' y='190' width='70' height='60' rx='8' fill='%23818cf8'/%3E%3Crect x='215' y='150' width='70' height='100' rx='8' fill='%236366f1'/%3E%3Crect x='320' y='110' width='70' height='140' rx='8' fill='%234f46e5'/%3E%3Crect x='425' y='85' width='70' height='165' rx='8' fill='%233730a3'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Performance Web e Acessibilidade"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Performance &amp; Acessibilidade</h3>
+            <p class="service-card__description">
+              Otimização de ativos, contraste adequado e estrutura acessível para todos os públicos.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              class="service-card__image"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23ecfeff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23cffafe'/%3E%3Crect x='105' y='105' width='390' height='42' rx='8' fill='%230891b2'/%3E%3Crect x='105' y='168' width='260' height='36' rx='8' fill='%2306b6d4'/%3E%3Crect x='105' y='224' width='170' height='36' rx='8' fill='%2322d3ee'/%3E%3C/svg%3E"
+              srcset="
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220'%3E%3Crect width='360' height='220' rx='10' fill='%23ecfeff'/%3E%3Crect x='42' y='52' width='276' height='32' rx='6' fill='%230891b2'/%3E%3Crect x='42' y='98' width='196' height='28' rx='6' fill='%2306b6d4'/%3E%3Crect x='42' y='140' width='136' height='28' rx='6' fill='%2322d3ee'/%3E%3C/svg%3E 360w,
+                data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340'%3E%3Crect width='600' height='340' rx='14' fill='%23ecfeff'/%3E%3Crect x='48' y='48' width='504' height='244' rx='10' fill='%23cffafe'/%3E%3Crect x='105' y='105' width='390' height='42' rx='8' fill='%230891b2'/%3E%3Crect x='105' y='168' width='260' height='36' rx='8' fill='%2306b6d4'/%3E%3Crect x='105' y='224' width='170' height='36' rx='8' fill='%2322d3ee'/%3E%3C/svg%3E 600w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              alt="Ilustração do serviço de Redesenho e Modernização de Sites"
+              width="600"
+              height="340"
+              loading="lazy"
+            />
+            <h3 class="service-card__title">Redesenho &amp; Modernização</h3>
+            <p class="service-card__description">
+              Atualização de interfaces legadas para layouts responsivos modernos sem perder identidade.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section class="section testimonials" id="depoimentos" aria-labelledby="titulo-depoimentos">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Depoimentos</p>
+          <h2 class="section__title" id="titulo-depoimentos">
+            O que dizem clientes fictícios sobre o nosso trabalho
+          </h2>
+        </header>
+
+        <div class="testimonials__grid">
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__quote">
+              “A Agência Criativa Web reformulou nosso portal institucional e o acesso mobile ficou impecável.
+              O tempo de navegação aumentou logo nas primeiras semanas.”
+            </p>
+            <footer class="testimonial-card__footer">
+              <strong class="testimonial-card__author">Marina Albuquerque</strong>
+              <span class="testimonial-card__role"> — Diretora de Produto, Horizonte Tech</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__quote">
+              “Organização técnica, atenção aos detalhes de layout e entrega muito clara. Nosso catálogo
+              passou a se adaptar perfeitamente em qualquer resolução.”
+            </p>
+            <footer class="testimonial-card__footer">
+              <strong class="testimonial-card__author">Rafael Nogueira</strong>
+              <span class="testimonial-card__role"> — Fundador, Café &amp; Letra Editora</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__quote">
+              “O novo design system trouxe consistência visual para toda a equipe e reduziu o retrabalho em
+              novas páginas de campanha.”
+            </p>
+            <footer class="testimonial-card__footer">
+              <strong class="testimonial-card__author">Camila Tavares</strong>
+              <span class="testimonial-card__role"> — Head de Marca, VerdeVivo Soluções</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="section section--alt contact" id="contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Contato</p>
+          <h2 class="section__title" id="titulo-contato">Vamos tirar o seu próximo projeto do papel</h2>
+          <p class="section__subtitle">
+            Entre em contato pelos canais abaixo ou envie uma mensagem diretamente pelo formulário.
+          </p>
+        </header>
+
+        <div class="contact__layout">
+          <aside class="contact__info" aria-label="Informações de contato da agência">
+            <h3 class="contact__info-title">Canais de Atendimento</h3>
+            <address class="contact__details">
+              <p class="contact__detail-item">
+                <strong class="contact__detail-label">Endereço:</strong>
+                Av. Rio Branco, 156 — Centro, Rio de Janeiro - RJ, CEP 20040-901
+              </p>
+              <p class="contact__detail-item">
+                <strong class="contact__detail-label">Telefone:</strong>
+                <a class="contact__link" href="tel:+552135550194">(21) 3555-0194</a>
+              </p>
+              <p class="contact__detail-item">
+                <strong class="contact__detail-label">E-mail:</strong>
+                <a class="contact__link" href="mailto:contato@agenciacriativaweb.com.br">
+                  contato@agenciacriativaweb.com.br
+                </a>
+              </p>
+            </address>
+          </aside>
+
+          <form class="contact-form" id="formulario-contato" action="#contato" method="get">
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="nome">Nome</label>
+              <input
+                type="text"
+                class="contact-form__input"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome completo"
+                required
+              />
+            </div>
+
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="email">E-mail</label>
+              <input
+                type="email"
+                class="contact-form__input"
+                id="email"
+                name="email"
+                placeholder="voce@exemplo.com.br"
+                required
+              />
+            </div>
+
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="mensagem">Mensagem</label>
+              <textarea
+                class="contact-form__textarea"
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Conte brevemente sobre o seu projeto ou necessidade"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Enviar mensagem</button>
+            <p class="contact-form__feedback" id="feedback-formulario" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+      <a href="#topo" class="footer__back-to-top">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const menuToggle = document.querySelector(".header__toggle");
+      const mainNav = document.querySelector(".header__nav");
+      const navLinks = document.querySelectorAll(".header__nav-link");
+      const form = document.getElementById("formulario-contato");
+      const feedback = document.getElementById("feedback-formulario");
+
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener("click", function () {
+          const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+          mainNav.classList.toggle("header__nav--open", !isExpanded);
+        });
+
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            menuToggle.setAttribute("aria-expanded", "false");
+            mainNav.classList.remove("header__nav--open");
+          });
+        });
+      }
+
+      if (form && feedback) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          const nomeInput = document.getElementById("nome");
+          const nome = nomeInput && nomeInput.value.trim() ? nomeInput.value.trim() : "visitante";
+          feedback.textContent =
+            "Obrigado, " + nome + ". Sua mensagem foi validada e registrada no formulário desta demonstração front-end.";
+          form.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+
+ 
